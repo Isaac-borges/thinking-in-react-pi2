@@ -1,0 +1,82 @@
+.container {
+  width: 100%;
+  max-width: 440px;
+  padding: 28px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px #0f172a0d;
+}
+
+.container h1 {
+  margin: 0 0 24px;
+  font-size: 26px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.searchBar {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.searchInput:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px #2563eb20;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #475569;
+  cursor: pointer;
+}
+
+.checkboxLabel input {
+  accent-color: #2563eb;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.table th,
+.table td {
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+.table thead th {
+  color: #0f172a;
+}
+
+.table th:last-child,
+.table td:last-child {
+  text-align: right;
+}
+
+.table .category {
+  background-color: #f1f5f9;
+  text-align: center;
+  color: #334155;
+}
+
+.outOfStock {
+  color: #dc2626;
+}
